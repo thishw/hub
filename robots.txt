@@ -1,3 +1,4 @@
+#DaumWebMasterTool:b63ae7cff0d42285a2045959a129b2581e1fa3f6687b3f5b9b2530e3a0fa3688:4djnnmDYbaXJEU0i2qqWPQ==
 # thishw.com = HW 허브 (project site — 다른 레포가 이 도메인에 붙는 것은 구조적으로 불가)
 User-agent: *
 Allow: /
