@@ -1,0 +1,17 @@
+# HW
+
+> 사고를 구조로, 구조를 발행으로. 기술과 투자, 그 사이의 생각들을 기록합니다.
+
+## 사이트
+
+- [HW Insight](https://insight.thishw.com/): 테크·투자·생각의 흐름을 해석하고 구조를 찾아 직접 적용해 본 기록.
+- [The Korea Pulse](https://pulse.koreasignals.com/): 한국 경제·시장 분석. 영문 발행.
+- [The Korea Wave](https://wave.koreasignals.com/): K컬처 산업·흥행 데이터 분석. 영문 발행.
+- [hiway-kit](https://hiway.thishw.com/ko/): Claude Code, Codex, Antigravity를 위한 계획·검수·완료 게이트 플러그인.
+- [Code Relay](https://code-relay.thishw.com/): 커뮤니티 초대 코드나 링크를 무작위로 뽑고 다음 사람과 공유할 수 있는 초대 릴레이 모음.
+
+## 채널 · 프로필
+
+- [Telegram 채널](https://t.me/hw_insight)
+- [GitHub](https://github.com/This-HW)
+- [LinkedIn](https://www.linkedin.com/in/thishw/)
