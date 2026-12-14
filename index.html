@@ -18,7 +18,11 @@
   <meta property="og:image" content="https://thishw.com/images/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="HW — 사고를 구조로, 구조를 발행으로 · thishw.com">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="HW — 사고를 구조로, 구조를 발행으로">
+  <meta name="twitter:description" content="기술과 투자, 그 사이의 생각들을 기록합니다.">
   <meta name="twitter:image" content="https://thishw.com/images/og-image.png">
 
   <script>
@@ -50,12 +54,24 @@
         "publisher": { "@id": "https://thishw.com/#person" }
       },
       {
+        "@type": "ProfilePage",
+        "@id": "https://thishw.com/#webpage",
+        "url": "https://thishw.com/",
+        "name": "HW — 사고를 구조로, 구조를 발행으로",
+        "inLanguage": "ko-KR",
+        "isPartOf": { "@id": "https://thishw.com/#website" },
+        "mainEntity": { "@id": "https://thishw.com/#person" },
+        "primaryImageOfPage": "https://thishw.com/images/og-image.png"
+      },
+      {
         "@type": "Person",
         "@id": "https://thishw.com/#person",
         "name": "HW",
         "url": "https://thishw.com/",
         "description": "기술과 투자, 그 사이의 생각들을 기록합니다.",
+        "mainEntityOfPage": { "@id": "https://thishw.com/#webpage" },
         "sameAs": [
+          "https://insight.thishw.com/about/",
           "https://insight.thishw.com/",
           "https://pulse.koreasignals.com/",
           "https://wave.koreasignals.com/",
