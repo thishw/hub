@@ -33,11 +33,14 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           git add index.html sitemap.xml
-          if git diff --cached --quiet; then exit 0; fi
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m '최근 글 갱신'
-          git -c credential.helper= -c credential.helper='!gh auth git-credential' push origin HEAD:main
+          if git diff --cached --quiet; then
+            if [[ "$GITHUB_EVENT_NAME" != workflow_dispatch ]]; then exit 0; fi
+          else
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m '최근 글 갱신'
+            git -c credential.helper= -c credential.helper='!gh auth git-credential' push origin HEAD:main
+          fi
 
           # GITHUB_TOKEN pushes trigger neither legacy Pages nor push workflows.
           gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
