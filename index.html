@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>HW (thishw.com) — 사고를 구조로, 구조를 발행으로</title>
-  <meta name="description" content="기술과 투자, 그 사이의 생각을 기록하는 HW의 허브. HW Insight와 한국 경제·K컬처 분석 매체 등 운영 사이트와 채널을 모았습니다.">
+  <meta name="description" content="기술과 투자, 그 사이의 생각을 기록하는 HW의 허브. HW Insight와 한국 경제·K컬처 분석 매체, 초대 릴레이 5개와 최근 글을 모았습니다.">
   <link rel="canonical" href="https://thishw.com/">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231a1f2e'/%3E%3Ctext x='32' y='42' font-family='-apple-system,sans-serif' font-size='26' font-weight='700' fill='%23e8ecf4' text-anchor='middle'%3EHW%3C/text%3E%3C/svg%3E">
@@ -12,7 +12,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="thishw.com">
   <meta property="og:title" content="HW (thishw.com) — 사고를 구조로, 구조를 발행으로">
-  <meta property="og:description" content="기술과 투자, 그 사이의 생각을 기록하는 HW의 허브. HW Insight와 한국 경제·K컬처 분석 매체 등 운영 사이트와 채널을 모았습니다.">
+  <meta property="og:description" content="기술과 투자, 그 사이의 생각을 기록하는 HW의 허브. HW Insight와 한국 경제·K컬처 분석 매체, 초대 릴레이 5개와 최근 글을 모았습니다.">
   <meta property="og:url" content="https://thishw.com/">
   <meta property="og:locale" content="ko_KR">
   <meta property="og:image" content="https://thishw.com/images/og-image.png">
@@ -22,7 +22,7 @@
   <meta property="og:image:alt" content="HW — 사고를 구조로, 구조를 발행으로 · thishw.com">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="HW (thishw.com) — 사고를 구조로, 구조를 발행으로">
-  <meta name="twitter:description" content="기술과 투자, 그 사이의 생각을 기록하는 HW의 허브. HW Insight와 한국 경제·K컬처 분석 매체 등 운영 사이트와 채널을 모았습니다.">
+  <meta name="twitter:description" content="기술과 투자, 그 사이의 생각을 기록하는 HW의 허브. HW Insight와 한국 경제·K컬처 분석 매체, 초대 릴레이 5개와 최근 글을 모았습니다.">
   <meta name="twitter:image" content="https://thishw.com/images/og-image.png">
 
   <script>
@@ -50,7 +50,7 @@
         "url": "https://thishw.com/",
         "name": "thishw.com",
         "alternateName": ["HW", "thishw"],
-        "description": "기술과 투자, 그 사이의 생각을 기록하는 HW의 허브. HW Insight와 한국 경제·K컬처 분석 매체 등 운영 사이트와 채널을 모았습니다.",
+        "description": "기술과 투자, 그 사이의 생각을 기록하는 HW의 허브. HW Insight와 한국 경제·K컬처 분석 매체, 초대 릴레이 5개와 최근 글을 모았습니다.",
         "inLanguage": "ko-KR",
         "publisher": { "@id": "https://thishw.com/#person" }
       },
@@ -73,11 +73,10 @@
         "description": "기술과 투자, 그 사이의 생각들을 기록합니다.",
         "mainEntityOfPage": { "@id": "https://thishw.com/#webpage" },
         "sameAs": [
-          "https://insight.thishw.com/about/",
           "https://insight.thishw.com/",
           "https://pulse.koreasignals.com/",
           "https://wave.koreasignals.com/",
-          "https://hiway.thishw.com/",
+          "https://hiway.thishw.com/ko/",
           "https://code-relay.thishw.com/",
           "https://t.me/hw_insight",
           "https://github.com/This-HW",
@@ -187,6 +186,13 @@
       font-size: 14.5px;
       color: var(--muted);
     }
+    a:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 3px;
+    }
+    .recent h3 { margin: 24px 0 10px; font-size: 16px; }
+    .recent .card { margin-bottom: 12px; overflow-wrap: anywhere; }
+    .recent time { font-size: 13px; color: var(--muted); }
     .links {
       display: flex;
       flex-wrap: wrap;
@@ -269,8 +275,51 @@
 
     <a class="card" href="https://code-relay.thishw.com/">
       <div class="name">Code Relay</div>
-      <div class="desc">커뮤니티 초대 릴레이 4개를 한곳에서 — 초대 코드나 링크를 무작위로 뽑아 해당 서비스에서 사용하고, 내 코드나 링크를 다음 사람과 공유</div>
+      <div class="desc">커뮤니티 초대 릴레이 5개(Muse·Pickle·Vooy·Instinct·Bird)를 한곳에서 — 초대 코드나 링크를 무작위로 뽑아 해당 서비스에서 사용하고, 내 코드나 링크를 다음 사람과 공유</div>
     </a>
+
+    <section class="recent" aria-labelledby="recent">
+      <h2 id="recent">최근 글</h2>
+    <!-- recent:start -->
+    <h3>HW Insight</h3>
+    <a class="card" href="https://insight.thishw.com/posts/agent-cloud-redesigning-infrastructure-for-how-ai-works/">
+      <time datetime="2026-11-30">2026-11-30</time>
+      <div class="name">에이전트 클라우드: AI가 일하는 방식에 맞춘 인프라의 재설계</div>
+      <div class="desc">한 AI가 답변을 마친 뒤에도 컴퓨터에서 코드를 실행하고, 작업 상태를 저장하며, 다른 에이전트에게 다음 일을 맡기는 장면을 떠올려보자.</div>
+    </a>
+    <a class="card" href="https://insight.thishw.com/posts/the-sequence-and-conditions-for-scalable-ai-automation/">
+      <time datetime="2026-11-18">2026-11-18</time>
+      <div class="name">확장 가능한 AI 자동화의 순서와 조건</div>
+      <div class="desc">자동화할 수 있다는 사실만으로 자동화의 가치가 증명되지는 않는다.</div>
+    </a>
+    <a class="card" href="https://insight.thishw.com/posts/claude-research-assistant-verification/">
+      <time datetime="2026-10-02">2026-10-02</time>
+      <div class="name">Claude를 신뢰할 수 있는 연구 보조자로 활용하는 단계별 전략</div>
+      <div class="desc">2026년 9월, Anthropic은 Claude가 문헌과 유전체 데이터를 읽고 찾아낸 분자 기계를 발표했다.</div>
+    </a>
+    <a class="card" href="https://insight.thishw.com/posts/beyond-the-noise-of-price/">
+      <time datetime="2026-09-30">2026-09-30</time>
+      <div class="name">가격의 소음 너머: 유리한 베팅을 반복하는 투자의 본질</div>
+      <div class="desc">이 글은 투자자 모니시 파브라이(Mohnish Pabrai)의 한 인터뷰와 성필규(알바트로스)의 『돈을 이기는 법』에서 읽은 생각을 바탕으로, 변동성이 큰 시장에서 무엇을 기준으로 삼을지 정리한…</div>
+    </a>
+    <h3>hiway-kit</h3>
+    <a class="card" href="https://hiway.thishw.com/ko/blog/code-navigation-and-project-setup/">
+      <time datetime="2026-11-18">2026-11-18</time>
+      <div class="name">hiway-kit의 코드 탐색과 프로젝트 설정</div>
+      <div class="desc">Oh My OpenAgent(OMO)를 시험해 hiway-kit에 적용할 코드 탐색 기능을 골랐습니다.</div>
+    </a>
+    <a class="card" href="https://hiway.thishw.com/ko/blog/the-last-task-never-closes/">
+      <time datetime="2026-07-07">2026-07-07</time>
+      <div class="name">마지막 태스크는 끝나지 않는다: 턴 경계에서 증발하는 완료 마킹, 그리고 3중 방어</div>
+      <div class="desc">사용자가 이상한 패턴을 보고했다: “작업이 다 끝났는데, 마지막 태스크가 완료 처리 안 된 채 자주 남아 있어.” 기능은 다 돌아간다.</div>
+    </a>
+    <a class="card" href="https://hiway.thishw.com/ko/blog/durable-executor-machine-gate/">
+      <time datetime="2026-07-03">2026-07-03</time>
+      <div class="name">완료를 주장이 아니라 명령의 출력으로: 장기 루프 에이전트의 durable 완료 게이트를 설계한 기록</div>
+      <div class="desc">앞선 두 글은 하네스/루프 엔지니어링의 지형도(리서치 노트)와 그것을 병렬 작업의 git 격리에 실전 적용한 기록이었다.</div>
+    </a>
+    <!-- recent:end -->
+    </section>
 
     <h2>채널 · 프로필</h2>
     <div class="links">
