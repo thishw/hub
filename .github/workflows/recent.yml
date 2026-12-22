@@ -1,0 +1,47 @@
+name: Recent posts
+
+on:
+  schedule:
+    - cron: '17 21 * * *' # 06:17 KST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  actions: write
+
+concurrency: recent-posts
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out main
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh repo clone "$GITHUB_REPOSITORY" . -- --branch main --depth 1
+
+      - name: Test and refresh both feeds
+        run: |
+          /usr/bin/python3 -I _scripts/test_recent.py -v
+          /usr/bin/python3 -I _scripts/recent.py
+
+      - name: Publish changed HTML
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add index.html sitemap.xml
+          if git diff --cached --quiet; then
+            if [[ "$GITHUB_EVENT_NAME" != workflow_dispatch ]]; then exit 0; fi
+          else
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m '최근 글 갱신'
+            git -c credential.helper= -c credential.helper='!gh auth git-credential' push origin HEAD:main
+          fi
+
+          # GITHUB_TOKEN pushes trigger neither legacy Pages nor push workflows.
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
+          gh workflow run indexnow.yml --ref main

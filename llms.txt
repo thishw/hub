@@ -8,7 +8,7 @@
 - [The Korea Pulse](https://pulse.koreasignals.com/): 한국 경제·시장 분석. 영문 발행.
 - [The Korea Wave](https://wave.koreasignals.com/): K컬처 산업·흥행 데이터 분석. 영문 발행.
 - [hiway-kit](https://hiway.thishw.com/ko/): Claude Code, Codex, Antigravity를 위한 계획·검수·완료 게이트 플러그인.
-- [Code Relay](https://code-relay.thishw.com/): 커뮤니티 초대 코드나 링크를 무작위로 뽑고 다음 사람과 공유할 수 있는 초대 릴레이 모음.
+- [Code Relay](https://code-relay.thishw.com/): 커뮤니티 초대 코드나 링크를 무작위로 뽑고 다음 사람과 공유할 수 있는 초대 릴레이 5개(Muse·Pickle·Vooy·Instinct·Bird).
 
 ## 채널 · 프로필
 
