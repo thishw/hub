@@ -10,8 +10,8 @@ from xml.etree import ElementTree
 
 KST = timezone(timedelta(hours=9))
 SOURCES = (
-    ("HW Insight", "https://insight.thishw.com/", "posts/", 4),
-    ("hiway-kit", "https://hiway.thishw.com/ko/blog/", "", 3),
+    ("HW Insight", "https://insight.thishw.com/", ("articles/", "posts/"), 4),
+    ("hiway-kit", "https://hiway.thishw.com/ko/blog/", ("",), 3),
 )
 START = "    <!-- recent:start -->"
 END = "    <!-- recent:end -->"
@@ -43,12 +43,13 @@ def fetch(url):
 
 
 def render(source, read):
-    name, base, path, limit = source
+    name, base, paths, limit = source
+    sections = tuple(base + path for path in paths)
     root = ElementTree.fromstring(read(base + "index.xml"))
     posts = []
     for item in root.findall("./channel/item"):
         link = item.findtext("link", "").strip()
-        if not link.startswith(base + path) or link == base + path:
+        if not link.startswith(sections) or link in sections:
             continue
         date = parsedate_to_datetime(item.findtext("pubDate", ""))
         if date.tzinfo is None:

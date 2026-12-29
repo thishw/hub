@@ -45,6 +45,32 @@ class RecentTests(unittest.TestCase):
         self.assertIn("?a=1&amp;b=2", html)
         self.assertNotIn("old", self.xml.read_text())
 
+    def test_insight_takes_both_article_sections_and_nothing_else(self):
+        def mixed(url):
+            if "insight" not in url:
+                return read(url)
+            xml = feed("insight.thishw.com/posts", (1, 2, 3))
+            for section, day in (("articles", 5), ("articles", 4), ("about", 7)):
+                item = feed(f"insight.thishw.com/{section}", (day,))
+                xml = xml.replace("</channel>", item[len("<rss><channel>"):-len("</channel></rss>")] + "</channel>")
+            # A section's own list page is not an article.
+            return xml.replace("/about/7/?a=1&amp;b=2", "/articles/")
+
+        recent["refresh"](self.root, mixed)
+        html = self.html.read_text()
+        order = [f"insight.thishw.com/{p}/?a" for p in ("articles/5", "articles/4", "posts/3", "posts/2")]
+        self.assertEqual([html.count(link) for link in order], [1, 1, 1, 1])
+        self.assertEqual(sorted(order, key=html.index), order)
+        self.assertEqual(html.count("https://insight."), 4)
+        self.assertNotIn('href="https://insight.thishw.com/articles/"', html)
+
+    def test_other_insight_pages_are_not_articles(self):
+        def about_only(url):
+            return feed("insight.thishw.com/about") if "insight" in url else read(url)
+
+        with self.assertRaises(ValueError):
+            recent["refresh"](self.root, about_only)
+
     def test_no_change_preserves_lastmod(self):
         recent["refresh"](self.root, read)
         self.xml.write_text("<lastmod>previous</lastmod>")
